@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4c4a3ce55eef7e4d9da610a442152f3, type: 3}
+  m_Name: ArmorShop
+  m_EditorClassIdentifier: Assembly-CSharp::ShopData
+  shopName: "\u9632\u5177\u5C4B"
+  canSell: 1
+  sellRatio: 0.5
+  entries:
+  - item: {fileID: 0}
+    equipment: {fileID: 11400000, guid: 0bca5d4fe40d0b1469ba57158c7873bd, type: 2}
+    priceOverride: 0
+    stock: -1
+  - item: {fileID: 0}
+    equipment: {fileID: 11400000, guid: 6e707136834da5a45bfa0d99c0d3fa5d, type: 2}
+    priceOverride: 0
+    stock: -1
+  - item: {fileID: 0}
+    equipment: {fileID: 11400000, guid: 12e50db5331c79a4a8e9e2e623575f65, type: 2}
+    priceOverride: 0
+    stock: -1
+  - item: {fileID: 0}
+    equipment: {fileID: 11400000, guid: 03efd2fd0111a3a4d9c7afaed5984441, type: 2}
+    priceOverride: 0
+    stock: -1
+  - item: {fileID: 0}
+    equipment: {fileID: 11400000, guid: 2e9a60d035b106344b868bf68ebe23d2, type: 2}
+    priceOverride: 0
+    stock: -1

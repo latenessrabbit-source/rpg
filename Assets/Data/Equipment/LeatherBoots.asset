@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88a92b84fa1f1074ba88c20f4eb90209, type: 3}
+  m_Name: LeatherBoots
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
+  itemName: "\u9769\u306E\u30D6\u30FC\u30C4"
+  price: 200
+  slot: 6
+  icon: {fileID: 0}
+  equipmentMesh: 
+  description: "\u4FCA\u654F\u3055\u3092\u9AD8\u3081\u308B\u30D6\u30FC\u30C4\u3002"
+  statModifiers:
+  - type: 4
+    value: 3
