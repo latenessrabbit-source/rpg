@@ -30,3 +30,6 @@ crashlytics-build.properties
 .aab
 .unitypackage
 .app
+Assets/Artsystack - Fantasy RPG GUI/PSD File/
+*.psd
+*.psb
