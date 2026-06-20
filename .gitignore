@@ -33,3 +33,9 @@ crashlytics-build.properties
 Assets/Artsystack - Fantasy RPG GUI/PSD File/
 *.psd
 *.psb
+# アセットパッケージ全体を除外（容量が大きいため）
+Assets/RPG Motion Master_Female/
+Assets/PurePoly/
+Assets/P09_Modular_Humanoid/
+Assets/MagicaCloth2/
+Assets/Artsystack - Fantasy RPG GUI/
